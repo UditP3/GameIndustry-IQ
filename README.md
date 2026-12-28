@@ -4,6 +4,9 @@
 
 GameIndustry IQ analyses the financial performance, profitability and financial stability of publicly listed gaming companies. Its current implementation focuses on quarterly revenue forecasting for Electronic Arts (EA) and Take-Two Interactive (TTWO).
 
+**Status:** Publicly deployed
+
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge&logo=streamlit)](https://gameindustry-iq.streamlit.app)
 
 ## Dashboard preview
 
