@@ -7,7 +7,7 @@ GameIndustry IQ analyses the financial performance, profitability and financial 
 
 ## Dashboard preview
 
-The Streamlit dashboard brings together company-level financial indicators, profitability analysis, financial stability metrics and quarterly revenue forecasts.
+The main dashboard provides a snapshot of the latest reported financial performance of Electronic Arts (EA) and Take-Two Interactive (TTWO), including revenue, operating profit margin and net profit margin.
 
 <p align="center">
   <img src="docs/images/dashboard-overview.webp" alt="GameIndustry IQ financial overview dashboard" width="100%">
