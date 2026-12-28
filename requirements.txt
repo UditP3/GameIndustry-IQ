@@ -1,0 +1,21 @@
+# Core data stack
+numpy
+pandas
+scipy
+statsmodels
+
+# Machine learning
+scikit-learn
+
+# Visualisation and dashboard
+plotly
+streamlit
+
+# SEC data collection and configuration
+requests
+python-dotenv
+
+# Notebooks and testing
+jupyter
+ipykernel
+pytest

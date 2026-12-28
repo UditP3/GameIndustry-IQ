@@ -1,0 +1,21 @@
+ticker,model,feature,importance,importance_type
+EA,Linear Regression,revenue_lag_1,0.3726695115040204,coefficient
+EA,Linear Regression,revenue_lag_2,0.478618133454744,coefficient
+EA,Linear Regression,revenue_lag_4,0.07361220601494065,coefficient
+EA,Linear Regression,revenue_rolling_mean_4,-0.05134630151593453,coefficient
+EA,Linear Regression,quarter_number,21471613.03277777,coefficient
+EA,Random Forest,revenue_lag_1,0.4103299977451701,feature_importance
+EA,Random Forest,revenue_lag_2,0.19414396324074956,feature_importance
+EA,Random Forest,revenue_lag_4,0.16510932840049033,feature_importance
+EA,Random Forest,revenue_rolling_mean_4,0.1911344217245369,feature_importance
+EA,Random Forest,quarter_number,0.03928228888905311,feature_importance
+TTWO,Linear Regression,revenue_lag_1,0.37332551678846493,coefficient
+TTWO,Linear Regression,revenue_lag_2,-0.34954040304390505,coefficient
+TTWO,Linear Regression,revenue_lag_4,-0.21144725288595348,coefficient
+TTWO,Linear Regression,revenue_rolling_mean_4,1.2584239492095048,coefficient
+TTWO,Linear Regression,quarter_number,-10480778.103373716,coefficient
+TTWO,Random Forest,revenue_lag_1,0.18069275936536344,feature_importance
+TTWO,Random Forest,revenue_lag_2,0.09968568397858582,feature_importance
+TTWO,Random Forest,revenue_lag_4,0.021990368360207783,feature_importance
+TTWO,Random Forest,revenue_rolling_mean_4,0.6725501626422147,feature_importance
+TTWO,Random Forest,quarter_number,0.02508102565362819,feature_importance
