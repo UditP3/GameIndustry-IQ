@@ -4,6 +4,41 @@
 
 GameIndustry IQ analyses the financial performance, profitability and financial stability of publicly listed gaming companies. Its current implementation focuses on quarterly revenue forecasting for Electronic Arts (EA) and Take-Two Interactive (TTWO).
 
+
+## Dashboard preview
+
+The Streamlit dashboard brings together company-level financial indicators, profitability analysis, financial stability metrics and quarterly revenue forecasts.
+
+<p align="center">
+  <img src="docs/images/dashboard-overview.webp" alt="GameIndustry IQ financial overview dashboard" width="100%">
+</p>
+
+## Screenshots
+
+### Revenue forecasting
+
+Compare Linear Regression, Random Forest and Seasonal Naive models using a chronological holdout, with MAE, RMSE and MAPE metrics.
+
+<p align="center">
+  <img src="docs/images/revenue-forecasting.webp" alt="Revenue forecasting model performance dashboard" width="100%">
+</p>
+
+### Profitability analysis
+
+Explore reported operating margins alongside the goodwill-impairment-adjusted view available for TTWO. The adjusted metric is an analytical view, not an official company-reported measure.
+
+<p align="center">
+  <img src="docs/images/profitability-analysis.webp" alt="Reported and adjusted operating profitability dashboard" width="100%">
+</p>
+
+### Financial stability
+
+Review liquidity ratios and liabilities-to-assets trends for EA and TTWO.
+
+<p align="center">
+  <img src="docs/images/financial-stability.webp" alt="Financial stability dashboard showing liquidity and liabilities-to-assets ratios" width="100%">
+</p>
+
 ## Research question
 
 How do changes in the gaming industry's economic and technological environment influence the financial performance and stability of major gaming companies?
